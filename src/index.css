@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Test to verify CSS is loading */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
